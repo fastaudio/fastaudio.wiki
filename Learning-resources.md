@@ -4,3 +4,7 @@ This section presents a list of learning resources to help understanding the fou
 
 - [Compact primer on digital signal processing](https://jackschaedler.github.io/circles-sines-signals/index.html)
 - [What is a fourier transform? by 3Blue1Brown](https://youtu.be/spUNpyF58BY)
+
+## Audio generation
+
+- [Generating music in the waveform domain](https://benanne.github.io/2020/03/24/audio-generation.html)
